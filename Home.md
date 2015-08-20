@@ -6,6 +6,8 @@ Also check out the [Homepage](http://ignorantguru.github.com/udevil/), [Distro P
 
 The SpaceFM/udevil IRC channel is #spacefm on irc.freenode.net
 
+User-Contributed: [bashdevil - bashmount on udevil](https://forums.gentoo.org/viewtopic-t-983824-highlight-spacefm.html) - This is a quick hack on bashmount-1.6.2 which allows it to run udisks-less, using udevil as the backend. This will be of use to those running a *kit-less system without udisks.
+
 Wiki Contents
 -------------
 (Add your pages here)
